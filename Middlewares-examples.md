@@ -63,7 +63,7 @@ Let's take an Oak example of how to count the time it takes to render a simple `
 // middlewares-timer.ts
 import { Application } from 'https://deno.land/x/sequoia@v0.5.0/mod.ts'
 
-const app = new Application({ logging: true })
+const app = new Application()
 const router = new Router()
 
 // Logger
