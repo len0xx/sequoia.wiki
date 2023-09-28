@@ -12,10 +12,10 @@ const app = new Application()
 const router = new Router()
 
 // Is going to be ran on every route
-router.GET('*', (context, next) => {
+router.GET('*', async (context, next) => {
     context.response.headers.set('X-Powered-By', 'Sequoia')
     console.log('Header middleware')
-    next()
+    await next()
 })
 
 // Only runs on /user route
