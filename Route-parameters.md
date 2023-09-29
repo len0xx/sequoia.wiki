@@ -2,6 +2,8 @@ To use params in your route simply prefix a wanted param with `:` like so: `/use
 
 Additionally, you can specify extected parameters in Context generic type like so: `Context<{ name?: string }>`. It will give you better intellisense on `context.request.params` object
 
+A route path is processed using [path-to-regexp](https://github.com/pillarjs/path-to-regexp). It gives you a wide variety of patterns to use in the path. Learn more about it [here](https://github.com/pillarjs/path-to-regexp#parameters)
+
 Here in the example we create a `Map` of users and then can access them via http requests to `/user/:name` route:
 
 ```javascript
