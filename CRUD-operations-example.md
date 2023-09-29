@@ -118,3 +118,5 @@ await app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net crud.ts`
+
+Or visit our example hosted at [Deno Deploy](https://sequoia-crud.deno.dev/posts)
