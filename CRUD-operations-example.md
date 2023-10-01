@@ -1,6 +1,6 @@
 Here is a simple example of creating RESTful API with all the CRUD operations on posts
 
-We want this API to be JSON only. So first let's set default `Content-Type` for our router to `application/json`:
+We want this API to be JSON only. So first let's set default `Content-Type` for our router (Read more about it at [Routing](https://github.com/len0xx/sequoia/wiki/Routing)) to `application/json`:
 ```javascript
 const router = new Router({
     type: 'application/json'
