@@ -25,8 +25,18 @@ Now we just need to declare all the route handlers, which can be seen in the ful
 
 ```javascript
 // crud.ts
-import { Application, HTTPResponse, HTTPError, HTTPStatus, Context, Router, BadRequestError, NotFoundError } from 'https://deno.land/x/sequoia@v0.5.3/mod.ts'
+import {
+    Application,
+    HTTPResponse,
+    HTTPError,
+    HTTPStatus,
+    Context,
+    Router,
+    BadRequestError,
+    NotFoundError
+} from 'https://deno.land/x/sequoia@v0.5.3/mod.ts'
 
+// Custom error handler to display errors as JSON
 const errorHandler = (_: Context, error: HTTPError) => {
     return new HTTPResponse({
         status: error.code,
