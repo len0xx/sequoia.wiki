@@ -25,7 +25,7 @@ Now we just need to declare all the route handlers, which can be seen in the ful
 
 ```javascript
 // crud.ts
-import { Application, HTTPResponse, HTTPError, HTTPStatus, Context, Router, BadRequestError, NotFoundError } from 'https://deno.land/x/sequoia@v0.5.1/mod.ts'
+import { Application, HTTPResponse, HTTPError, HTTPStatus, Context, Router, BadRequestError, NotFoundError } from 'https://deno.land/x/sequoia@v0.5.3/mod.ts'
 
 const errorHandler = (_: Context, error: HTTPError) => {
     return new HTTPResponse({
@@ -66,7 +66,7 @@ router.GET('/posts/:id', (context: Context<{ id?: string }>) => {
 })
 
 router.POST('/posts', async (context) => {
-    const { id, text } = (await context.request.originalRequest.json()) as Partial<Post>
+    const { id, text } = (await context.request.json()) as Partial<Post>
     if (!id || !text) {
         throw new BadRequestError('Fields "id" and "text" are required')
     }
@@ -83,7 +83,7 @@ router.POST('/posts', async (context) => {
 
 router.PUT('/posts/:id', async (context: Context<{ id?: string }>) => {
     const { id } = context.request.params
-    const { text } = (await context.request.originalRequest.json()) as { text?: string }
+    const { text } = (await context.request.json()) as { text?: string }
     if (!id || !isValid(+id) || !text) {
         throw new BadRequestError('Please specify a correct post id and text')
     }
