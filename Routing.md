@@ -1,4 +1,4 @@
-> Sequoia supports the use of `app.use()` as some other frameworks by default, but the core idea of this library is to use `Routers`. Only use `app.use()` if it's impossible to achieve what you want with `Routers`
+> Sequoia supports the use of `app.use()` as some other frameworks by default (however it might change after reaching `v1.0.0` milestone), but the core idea of this library is to use `Routers`. Only use `app.use()` if it's impossible to achieve what you want with `Routers`
 
 ## Router usage
 
