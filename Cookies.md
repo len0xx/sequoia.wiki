@@ -22,7 +22,7 @@ router.GET('/', (context) => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net cookies.ts`
@@ -49,7 +49,7 @@ router.GET('/clear-cookies', (context) => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net clear-cookies.ts`
