@@ -34,7 +34,7 @@ import {
     Router,
     BadRequestError,
     NotFoundError
-} from 'https://deno.land/x/sequoia@v0.5.3/mod.ts'
+} from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
 
 // Custom error handler to display errors as JSON
 const errorHandler = (_: Context, error: HTTPError) => {
