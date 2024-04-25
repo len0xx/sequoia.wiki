@@ -4,7 +4,7 @@ Create a standard web server that responds with JSON on `http://localhost:8000`:
 
 ```javascript
 // basic.ts
-import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.5.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
 
 const app = new Application()
 const router = new Router()
