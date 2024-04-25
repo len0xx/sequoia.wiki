@@ -45,7 +45,7 @@ const router = new Router()
 router.GET('/user-agent', (ctx) => new HTTPResponse(ctx.request.headers.get('User-Agent')))
 
 app.useRouter(router)
-await app.listen({ port: 8080 })
+app.listen({ port: 8080 })
 ```
 
 ## Customizing Router
@@ -90,7 +90,7 @@ router.GET(/[a-zA-Z]{3}/, (ctx) => new HTTPResponse(`Congrats, you've reached it
 router.GET('*', () => new HTTPResponse('Try navigating to "/abc"'))
 
 app.useRouter(router)
-await app.listen({ port: 8080 })
+app.listen({ port: 8080 })
 ```
 
 Also note that you can use `'*'` path to create a middleware that'll run on every request (Only if the request wasn't handled by the previous middlewares)
