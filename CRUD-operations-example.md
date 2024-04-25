@@ -124,7 +124,7 @@ router.DELETE('/posts/:id', (context: Context<{ id?: string }>) => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net crud.ts`
