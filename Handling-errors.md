@@ -28,7 +28,7 @@ router.GET('/secure-resource', (context) => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Sequoia will take care of this thrown error and will render an `HTTPResponse` with status of 405: Not Allowed. No need to construct it, the library will do this for you.
@@ -46,7 +46,7 @@ const errorHandler = (context: Context, error: HTTPError): HTTPResponse => {
 }
 
 app.handleErrors(errorHandler)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 This function will now be ran whenever an exception of HTTPError class will be thrown anywhere in a middleware. The response that's returned from this error handler will be rendered to the user
