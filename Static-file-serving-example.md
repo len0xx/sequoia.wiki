@@ -21,7 +21,7 @@ router.GET('/', (context) => {
 router.static('/static', `${Deno.cwd()}/examples/static`)
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 After that just create a file at `/static/text.txt` and run `deno run --allow-net --allow-read=static static.ts`
