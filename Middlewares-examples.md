@@ -50,7 +50,7 @@ router.GET('/post', () => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net middlewares-simple.ts`
@@ -85,7 +85,7 @@ router.GET('*', async (ctx, next) => {
 router.GET('/', () => new HTTPResponse({ body: 'Hello World!' }))
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net middlewares-timer.ts`
