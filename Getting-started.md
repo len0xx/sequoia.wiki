@@ -20,7 +20,7 @@ router.GET('/', (context) => {
 })
 
 app.useRouter(router)
-await app.listen({ port: 8000 })
+app.listen({ port: 8000 })
 ```
 
 Run it with `deno run --allow-net basic.ts`
