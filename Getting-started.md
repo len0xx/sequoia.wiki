@@ -4,12 +4,12 @@ Create a standard web server that responds with JSON on `http://localhost:8000`:
 
 ```javascript
 // basic.ts
-import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
 
-router.GET('/', (context) => {
+router.GET('/', (_context) => {
     const body = { ok: true, user: { id: 1, name: 'John Doe' } }
 
     return new HTTPResponse({
