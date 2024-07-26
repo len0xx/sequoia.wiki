@@ -3,7 +3,7 @@ In Sequoia there is a great mechanism that lets you handle the errors the way yo
 Also there is a whole lot of error classes that correspond to HTTP error statuses like `BadRequestError`, `UnauthorizedError` and others. You can throw them in your middleware just like this:
 
 ```javascript
-import { Application, HTTPStatus, Router, NotAllowedError, HTTPResponse } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPStatus, Router, NotAllowedError, HTTPResponse } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
@@ -35,7 +35,7 @@ Sequoia will take care of this thrown error and will render an `HTTPResponse` wi
 
 To define a custom error handler, set it in your app:
 ```javascript
-import { Application, Context, HTTPError, HTTPResponse } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, Context, HTTPError, HTTPResponse } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const errorHandler = (context: Context, error: HTTPError): HTTPResponse => {
