@@ -6,7 +6,7 @@ You can define a folder to serve static files from right in your application cod
 
 ```javascript
 // static.ts
-import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
@@ -32,13 +32,13 @@ Another way of serving static files is through CLI, and there are 2 approaches. 
 
 ### 1. Using `deno run`
 
-To serve it we just call `deno run --allow-net --allow-read=static https://deno.land/x/sequoia@v0.6.1/serve.ts ./static`
+To serve it we just call `deno run --allow-net --allow-read=static https://deno.land/x/sequoia@v0.6.6/serve.ts ./static`
 
 But this command is too long because of the URL in it. So there is the better way to do it
 
 ### 2. Using `deno install`
 
-First we need to install the `serve.ts` utility from `https://deno.land/x/sequoia@v0.6.1`. We can do this with this command: `deno install --allow-net --allow-read -n serve https://deno.land/x/sequoia@v0.6.1/serve.ts`
+First we need to install the `serve.ts` utility from `https://deno.land/x/sequoia@v0.6.6`. We can do this with this command: `deno install --allow-net --allow-read -n serve https://deno.land/x/sequoia@v0.6.6/serve.ts`
 
 After the script is installed, add the path to your environment: `export PATH="$HOME/.deno/bin:$PATH"`. Read more about `deno install` [here](https://docs.deno.com/runtime/manual/tools/script_installer)
 
