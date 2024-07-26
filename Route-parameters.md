@@ -8,7 +8,7 @@ Here in the example we create a `Map` of users and then can access them via http
 
 ```javascript
 // params.ts
-import { Application, HTTPResponse, HTTPStatus, Router, Context } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router, Context } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
