@@ -37,12 +37,12 @@ A handler which was specified by the `GET` method will only be executed when the
 
 To connect the Router to the app use `useRouter` method:
 ```javascript
-import { Application, Router, HTTPResponse } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, Router, HTTPResponse } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
 
-router.GET('/user-agent', (ctx) => new HTTPResponse(ctx.request.headers.get('User-Agent')))
+router.GET('/', (ctx) => new HTTPResponse(ctx.request.headers.get('User-Agent') || 'unknown'))
 
 app.useRouter(router)
 app.listen({ port: 8080 })
@@ -81,7 +81,7 @@ By using `RouterOptions` you can set default Response status, headers and Conten
 
 You can go beyond using strings in `path` and use `RegExp` as the path specifier. For example you can create a route which will execute the middleware whenever you make a request to the path which contains any latin letter with the length of 3 symbols:
 ```javascript
-import { Application, Router, HTTPResponse } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, Router, HTTPResponse } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
