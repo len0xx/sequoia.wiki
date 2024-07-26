@@ -4,7 +4,7 @@ To read/write cookies you can access the `set()` and `get()` methods on the `Con
 
 ```javascript
 // cookies.ts
-import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
@@ -31,7 +31,7 @@ To clear the cookie on the response, use `delete()` method:
 
 ```javascript
 // clear-cookies.ts
-import { Application, HTTPResponse, HTTPStatus, Router } from 'https://deno.land/x/sequoia@v0.6.1/mod.ts'
+import { Application, HTTPResponse, HTTPStatus, Router } from 'jsr:@sequoia/sequoia@0.6.6'
 
 const app = new Application()
 const router = new Router()
